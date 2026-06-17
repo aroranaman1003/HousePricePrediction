@@ -1,59 +1,50 @@
 # House Price Prediction
 
-## Overview
-
-This project predicts house prices using Machine Learning techniques. The objective is to analyze housing data, identify important features affecting house prices, and compare the performance of different regression models.
+## Objective
+Build machine learning models to predict house prices based on property features and identify the factors that influence house prices the most.
 
 ## Dataset
-
-Source: Housing Prices Dataset (Kaggle)
-
-The dataset contains various house attributes such as:
-
-* Area
-* Bedrooms
-* Bathrooms
-* Stories
-* Parking
-* Furnishing Status
-* Other amenities
-
-Target Variable:
-
-* Price
-
-## Project Objectives
-
-* Perform data exploration and cleaning
-* Handle categorical features
-* Build Linear Regression model
-* Build Random Forest Regressor model
-* Compare model performance
-* Visualize important trends and relationships
-* Generate insights for real estate decision-making
+Housing Prices Dataset (Kaggle)
 
 ## Technologies Used
+- Python
+- Pandas
+- NumPy
+- Scikit-Learn
+- Matplotlib
+- Seaborn
+- Jupyter Notebook
 
-* Python
-* Pandas
-* NumPy
-* Matplotlib
-* Seaborn
-* Scikit-learn
-* Jupyter Notebook
+## Project Workflow
 
-## Project Structure
+### Task 1 - Data Loading & Exploration
+- Loaded Housing.csv
+- Displayed first 10 rows
+- Checked dataset shape
+- Identified target and feature columns
+- Checked missing values
 
-HousePricePrediction_NamanArora/
+### Task 2 - Data Cleaning
+- Checked missing values
+- Checked duplicate rows
+- Applied One-Hot Encoding
+- Retained meaningful features
 
-* Housing.csv
-* README.md
-* requirements.txt
-* notebooks/
-* charts/
-* reports/
-* notes/
+### Task 3 - Model Building
+- Linear Regression
+- Random Forest Regressor
+- MAE Evaluation
+- RMSE Evaluation
+- R² Score Evaluation
+- Model Comparison
 
-## Status
+### Task 4 - Visualization
+- House Price Distribution Histogram
+- Correlation Heatmap
+- Actual vs Predicted Scatter Plot
 
-In Progress
+### Task 5 - Insights
+Included in notebook and summary report.
+
+## Author
+Naman Arora

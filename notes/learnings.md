@@ -1,16 +1,28 @@
 # Learnings
 
-## Key Concepts Learned
+## Week 1 Internship Project
 
-* Machine Learning Regression
-* Data Exploration using Pandas
-* Feature Engineering
-* One-Hot Encoding
-* Linear Regression
-* Random Forest Regression
-* Model Evaluation using:
+### Concepts Learned
 
-  * MAE
-  * RMSE
-  * R² Score
-* Data Visualization using Matplotlib and Seaborn
+- Data Loading using Pandas
+- Data Exploration
+- Missing Value Analysis
+- Duplicate Row Detection
+- One-Hot Encoding
+- Feature Selection
+- Train-Test Split
+- Linear Regression
+- Random Forest Regressor
+- MAE
+- RMSE
+- R² Score
+- Correlation Analysis
+- Data Visualization
+
+### Key Takeaways
+
+- Machine Learning models require numerical data.
+- One-Hot Encoding converts categorical data into numerical format.
+- Lower MAE and RMSE indicate better performance.
+- Higher R² Score indicates better predictive power.
+- Data visualization helps understand relationships between features.

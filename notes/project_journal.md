@@ -2,11 +2,27 @@
 
 ## Day 1
 
-### Project Setup
+- Created project repository
+- Downloaded Housing dataset
+- Set up folder structure
+- Created Jupyter Notebook
+- Completed Task 1
+- Completed Task 2
 
-* Created GitHub repository
-* Created project structure
-* Downloaded Housing Prices dataset
-* Set up Jupyter Notebook in VS Code
-* Loaded Housing.csv successfully
-* Started data exploration
+## Day 2
+
+- Built Linear Regression model
+- Evaluated model performance
+- Built Random Forest Regressor
+- Compared model performance
+
+## Day 3
+
+- Created visualizations
+- Generated project report
+- Updated README
+
+## Day 4
+
+- Final review
+- Submission preparation
