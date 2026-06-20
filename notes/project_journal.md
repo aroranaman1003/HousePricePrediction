@@ -26,3 +26,16 @@
 
 - Final review
 - Submission preparation
+
+
+## Project Progress
+
+- Created project structure
+- Loaded and explored dataset
+- Performed data cleaning
+- Applied one-hot encoding
+- Trained Linear Regression model
+- Trained Random Forest model
+- Compared model performance
+- Generated visualizations
+- Derived business insights

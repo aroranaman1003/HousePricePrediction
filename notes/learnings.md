@@ -26,3 +26,18 @@
 - Lower MAE and RMSE indicate better performance.
 - Higher R² Score indicates better predictive power.
 - Data visualization helps understand relationships between features.
+
+## Model Performance
+
+Linear Regression:
+- MAE: 970043
+- RMSE: 1324507
+- R² Score: 0.653
+
+Random Forest:
+- MAE: 1021546
+- RMSE: 1400566
+- R² Score: 0.612
+
+Observation:
+Linear Regression performed better than Random Forest on this dataset.

@@ -1,0 +1,52 @@
+# House Price Prediction – Project Summary
+
+## Objective
+
+The objective of this project was to build machine learning models capable of predicting house prices using various property features and to identify the factors that have the strongest influence on housing prices.
+
+## Dataset
+
+The Housing Prices Dataset from Kaggle was used for this project. The dataset contains 545 records and 13 columns describing different characteristics of houses, including area, bedrooms, bathrooms, parking availability, furnishing status, and other amenities.
+
+## Data Preparation
+
+The dataset was explored using Pandas. Missing values and duplicate records were checked before model development. Categorical variables such as mainroad, guestroom, basement, air conditioning, and furnishing status were converted into numerical form using One-Hot Encoding.
+
+## Model Building
+
+Two regression models were trained and evaluated:
+
+1. Linear Regression
+2. Random Forest Regressor
+
+The dataset was divided into training and testing sets using an 80:20 split.
+
+## Results
+
+### Linear Regression
+
+* MAE: 970,043
+* RMSE: 1,324,507
+* R² Score: 0.653
+
+### Random Forest Regressor
+
+* MAE: 1,021,546
+* RMSE: 1,400,566
+* R² Score: 0.612
+
+The Linear Regression model outperformed the Random Forest Regressor on this dataset.
+
+## Key Findings
+
+The correlation analysis showed that area and number of bathrooms were the most influential factors affecting house prices. Other important features included air conditioning, number of stories, parking availability, and preferred area location.
+
+An interesting observation was that unfurnished houses generally had lower prices compared to furnished properties.
+
+## Recommendation
+
+Real estate businesses should emphasize property size, bathroom count, parking availability, and modern amenities when marketing houses, as these features have the strongest impact on property value.
+
+## Conclusion
+
+This project successfully developed and evaluated machine learning models for house price prediction. Linear Regression achieved the best performance and provided reliable predictions for this dataset.
